@@ -1,0 +1,36 @@
+{
+  "name": "cypress-automation-bdd",
+  "version": "1.0.0",
+  "description": "Plural Health QA Assessment - Cypress BDD Framework with Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:headed": "cypress run --headed",
+    "test:standard": "cypress run --env TAGS='@standard_user'",
+    "test:locked": "cypress run --env TAGS='@locked_out_user'",
+    "test:problem": "cypress run --env TAGS='@problem_user'"
+  },
+  "keywords": [
+    "cypress",
+    "bdd",
+    "cucumber",
+    "automation",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^23.2.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^15.9.0"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": "cypress/e2e/step_definitions/**/*.js",
+    "filterSpecs": true,
+    "omitFiltered": true
+  }
+}
