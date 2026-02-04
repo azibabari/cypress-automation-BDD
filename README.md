@@ -232,11 +232,3 @@ These are intentional bugs in the SauceDemo application for testing purposes.
 - **JavaScript (ES6+)** - Programming language
 - **Gherkin** - BDD syntax
 
-## 👤 Author
-
-Plural Health QA Assessment Submission
-
-## 📄 License
-
-ISC
-
