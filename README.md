@@ -1,4 +1,4 @@
-# Cypress BDD Automation Framework - Plural Health QA Assessment
+# Cypress BDD Automation Framework
 
 This project is a comprehensive test automation framework built with **Cypress** and **BDD (Behavior-Driven Development)** using Cucumber for testing the SauceDemo application.
 
